@@ -1,0 +1,16 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Benteng Piksel</title><style>
+html,body{margin:0;height:100%;background:#0d0f1a;color:#fff;font:13px monospace;display:flex;align-items:center;justify-content:center;overflow:hidden;user-select:none;touch-action:manipulation}
+#stage{position:relative;width:640px;height:360px;flex:none}
+canvas{image-rendering:pixelated;display:block}
+.ui{position:absolute;inset:0;pointer-events:none}.ui *{pointer-events:auto}
+button{font:bold 12px monospace;color:#fff;background:#2b3157;border:2px solid #7c86c9;border-bottom-width:4px;border-radius:6px;padding:4px 8px;cursor:pointer}
+button:active{transform:translateY(2px)}button:disabled{opacity:.4}button.on{border-color:#ffd45e;background:#4a4378}
+.go{background:#2f8f55;border-color:#8ff0ae;font-size:18px;padding:8px 26px}
+.p{position:absolute;background:#171a2ee8;border:2px solid #4a5290;border-radius:8px;padding:5px}
+#modal{position:absolute;inset:16px;overflow:auto;text-align:center;display:none;z-index:5;padding:10px}
+.row{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;align-items:center;margin:5px 0}
+img{image-rendering:pixelated;vertical-align:middle}
+html,body{display:block;width:100%}#stage{position:absolute;left:50%;top:50%;margin:-180px 0 0 -320px}
+</style></head><body><div id="stage"><canvas id="c" width="640" height="360"></canvas><div class="ui" id="ui"></div><div class="p" id="modal"></div></div>
+<script src="game.js"></script><script src="lopoki.js"></script><script src="cerita.js"></script><script src="misi.js"></script><script src="baru.js"></script><script src="rapi.js"></script></body></html>
