@@ -6,7 +6,7 @@ addEventListener('resize', fit); fit();
 // ---------- simpanan ----------
 let S = { name: 'Pemain', face: 0, xp: 0, max: 1, stars: {}, gem: 0, up: [0, 0, 0], sound: true, dmg: true, auto: false, ach: [], kills: 0, day: '', seen: [] };
 try { Object.assign(S, JSON.parse(localStorage.getItem('benteng'))); } catch (e) {}
-const save = () => { try { localStorage.setItem('benteng', JSON.stringify(S)); } catch (e) {} };
+function save() { S.t = Date.now(); try { localStorage.setItem('benteng', JSON.stringify(S)); } catch (e) {} window.simpanAwan?.(); }
 let ac;
 function beep(f, d = .07) {
   if (!S.sound) return;
@@ -302,6 +302,7 @@ function draw(now) {
   for (const [w, c] of [[38, '#0005'], [32, th[3]]]) {
     g.strokeStyle = c; g.lineWidth = w; g.lineJoin = g.lineCap = 'round'; g.beginPath(); p.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke();
   }
+  window.hias?.();
   g.imageSmoothingEnabled = false; g.textAlign = 'center'; g.font = 'bold 11px monospace';
   if (!G) {
 
